@@ -1,1 +1,1 @@
-[[Who is using CSSOM.js]]
+[[Who uses CSSOM.js|Who-uses-CSSOM.js]] 
